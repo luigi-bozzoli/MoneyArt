@@ -1,0 +1,404 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796027787555,2817,SetupLogin,200,,setUp Thread Group (Login Unico Preliminare) 1-1,text,true,,44235,275,1,1,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/login,2804,0,104
+1796027791910,310,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,1,1,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,310,0,4
+1796027792222,74,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,1,1,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,74,0,0
+1796027792298,78,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,2,2,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,78,0,0
+1796027792378,147,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,2,2,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,146,0,0
+1796027792310,227,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,2,2,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,227,0,4
+1796027792528,163,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,2,2,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,163,0,0
+1796027792540,288,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,3,3,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,288,0,0
+1796027792694,228,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,3,3,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,228,0,0
+1796027792726,267,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,3,3,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,267,0,12
+1796027792829,257,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,3,3,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,257,0,0
+1796027792926,310,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,310,0,0
+1796027793087,221,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,221,0,0
+1796027792994,326,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,false,Offerta rifiutata (risposta false),172,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,326,0,0
+1796027793237,182,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,182,0,0
+1796027793113,321,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,false,Offerta rifiutata (risposta false),172,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,321,0,8
+1796027793321,174,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,174,0,0
+1796027793310,232,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,232,0,0
+1796027793422,280,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,280,0,0
+1796027793436,367,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,367,0,0
+1796027793497,650,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,649,0,0
+1796027793511,967,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,967,0,5
+1796027793544,1134,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1134,0,0
+1796027793703,1172,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1172,0,0
+1796027793804,1149,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1148,0,0
+1796027794149,901,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,900,0,0
+1796027794480,812,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,812,0,0
+1796027794679,753,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,753,0,0
+1796027794877,726,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,726,0,0
+1796027794955,716,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,716,0,0
+1796027795050,791,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,790,0,0
+1796027795293,635,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,635,0,0
+1796027795434,773,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,773,0,0
+1796027795604,753,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,753,0,0
+1796027795673,790,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,790,0,0
+1796027795842,865,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,865,0,0
+1796027796465,377,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,377,0,0
+1796027795929,938,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,937,0,0
+1796027796209,673,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,672,0,0
+1796027796358,537,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,536,0,0
+1796027796708,410,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,410,0,0
+1796027796896,363,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,363,0,0
+1796027796843,430,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,430,0,0
+1796027796867,436,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,436,0,0
+1796027796885,449,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,448,0,0
+1796027797120,386,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,386,0,0
+1796027797274,369,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,368,0,0
+1796027797260,428,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,428,0,0
+1796027797304,446,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,446,0,0
+1796027797335,481,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,481,0,0
+1796027797506,373,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,373,0,0
+1796027797642,320,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,320,0,0
+1796027797688,350,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,350,0,0
+1796027797750,365,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,365,0,0
+1796027797816,389,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,389,0,0
+1796027797880,424,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,423,0,0
+1796027797963,481,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,481,0,0
+1796027798039,480,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,480,0,0
+1796027798117,478,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,477,0,0
+1796027798206,475,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,475,0,0
+1796027798307,437,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,437,0,0
+1796027798445,364,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,364,0,0
+1796027798519,383,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,382,0,0
+1796027798598,388,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,388,0,0
+1796027798682,407,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,407,0,0
+1796027798812,355,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,355,0,0
+1796027798746,447,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,447,0,0
+1796027798903,382,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,382,0,0
+1796027798987,403,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,403,0,0
+1796027799094,414,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,414,0,0
+1796027799168,432,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,432,0,0
+1796027799194,497,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,497,0,0
+1796027799286,471,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,471,0,0
+1796027799390,445,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,445,0,0
+1796027799510,395,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,395,0,0
+1796027799601,402,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,402,0,0
+1796027799692,416,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,416,0,0
+1796027799758,446,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,446,0,0
+1796027799836,508,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,508,0,0
+1796027799906,549,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,549,0,0
+1796027800004,544,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,544,0,0
+1796027800109,551,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,551,0,0
+1796027800205,598,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,598,0,0
+1796027800346,565,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,565,0,0
+1796027800456,527,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,526,0,0
+1796027800548,498,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,498,0,0
+1796027800661,474,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,474,0,0
+1796027800804,410,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,410,0,0
+1796027800913,380,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,380,0,0
+1796027800984,405,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,405,0,0
+1796027801047,416,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,416,0,0
+1796027801136,426,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,426,0,0
+1796027801216,443,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,442,0,0
+1796027801294,437,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,437,0,0
+1796027801389,830,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,19,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,829,0,0
+1796027801464,1415,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,66,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1415,0,0
+1796027801563,1684,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1684,0,0
+1796027801659,1855,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1855,0,0
+1796027801733,2762,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2756,0,0
+1796027802220,3611,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3611,0,0
+1796027802880,4899,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4899,0,0
+1796027803248,4685,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4684,0,0
+1796027803516,5989,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5989,0,0
+1796027803700,5820,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-38,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5820,0,2
+1796027803701,5836,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-20,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5835,0,1
+1796027803711,5866,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-27,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5866,0,2
+1796027803888,5718,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-46,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5718,0,13
+1796027803828,5797,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-63,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5797,0,4
+1796027804034,5611,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-26,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5610,0,3
+1796027804052,5614,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-6,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5614,0,4
+1796027803988,5736,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-55,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5736,0,2
+1796027803956,5789,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-54,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5789,0,4
+1796027803759,6213,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-43,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6213,0,5
+1796027803906,6150,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-56,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6150,0,10
+1796027803754,6382,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-41,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6382,0,2
+1796027804029,6136,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-12,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6136,0,3
+1796027803834,6347,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-62,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6347,0,7
+1796027803724,6498,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-21,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6498,0,17
+1796027809746,568,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-54,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,568,0,0
+1796027803966,6435,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-60,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6435,0,2
+1796027803696,6735,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-32,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6734,0,2
+1796027804057,6514,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-4,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6514,0,2
+1796027804036,6712,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-7,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6711,0,4
+1796027804020,6735,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-16,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6735,0,11
+1796027803694,7082,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-78,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7082,0,10
+1796027803988,6980,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-1,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6980,0,13
+1796027804045,6948,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-64,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6948,0,3
+1796027803994,7035,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-31,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7035,0,6
+1796027803916,7197,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-11,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7197,0,24
+1796027803982,7158,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-33,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7158,0,6
+1796027803921,7452,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-52,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7452,0,2
+1796027804049,7352,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-68,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7352,0,1
+1796027803810,7606,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-66,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7606,0,15
+1796027803760,7695,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-61,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7695,0,2
+1796027803752,7777,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-42,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7777,0,3
+1796027803892,7680,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-71,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7680,0,13
+1796027803748,7862,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-49,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7862,0,2
+1796027803873,7765,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-40,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7764,0,14
+1796027804007,7661,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-50,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7661,0,1
+1796027804056,7626,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-5,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7626,0,3
+1796027803920,7794,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-35,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7794,0,26
+1796027804043,7811,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-28,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7811,0,2
+1796027803875,8020,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-47,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8020,0,13
+1796027803711,8329,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-22,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8329,0,3
+1796027803701,8377,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-25,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8377,0,3
+1796027803872,8351,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-48,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8351,0,3
+1796027803843,8398,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-30,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8398,0,2
+1796027804053,8248,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-23,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8248,0,4
+1796027804053,8371,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-44,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8371,0,2
+1796027803778,8811,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-74,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8811,0,8
+1796027804034,8653,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-65,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8653,0,2
+1796027803748,8979,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-58,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8979,0,2
+1796027804001,8777,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-69,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8777,0,3
+1796027803844,8996,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-70,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8996,0,7
+1796027803694,9181,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-13,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9181,0,10
+1796027804034,8958,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-9,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,8958,0,5
+1796027805832,7178,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7178,0,0
+1796027803722,9383,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-39,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9383,0,18
+1796027803972,9263,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-17,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9263,0,8
+1796027803779,9668,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-45,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9668,0,13
+1796027804060,9428,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-79,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9427,0,2
+1796027803707,9800,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-34,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9800,0,2
+1796027803958,9564,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-8,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9564,0,2
+1796027803749,9806,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-10,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9806,0,1
+1796027803844,9754,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-77,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9754,0,23
+1796027803907,9849,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-76,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9849,0,4
+1796027803696,10152,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-14,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10152,0,9
+1796027803961,9906,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-80,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,9906,0,1
+1796027803932,10031,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-36,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10031,0,24
+1796027803971,10042,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-72,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10042,0,10
+1796027803741,10316,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-57,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10315,0,6
+1796027803977,10114,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-2,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10114,0,3
+1796027803715,10481,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-19,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10481,0,8
+1796027803844,10435,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-37,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10435,0,19
+1796027803706,10603,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-29,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10603,0,10
+1796027803830,10701,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-3,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10700,0,11
+1796027803755,10857,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-18,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10857,0,5
+1796027807933,6706,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,false,Offerta rifiutata (risposta false),172,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6705,0,0
+1796027803962,10745,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-51,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10745,0,3
+1796027804043,10693,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-59,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10693,0,4
+1796027803812,11027,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-73,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,11027,0,16
+1796027804007,10866,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-53,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10866,0,12
+1796027803965,11038,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-15,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,11038,0,2
+1796027803780,11241,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-67,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,11241,0,14
+1796027807782,7423,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,false,Offerta rifiutata (risposta false),172,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,7423,0,0
+1796027804048,11190,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-75,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,11190,0,2
+1796027803749,11541,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-24,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,11541,0,3
+1796027804496,10869,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,false,Offerta rifiutata (risposta false),172,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,10868,0,0
+1796027809522,5873,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-38,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5872,0,0
+1796027809609,5823,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-46,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5823,0,0
+1796027809647,5898,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-26,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5898,0,0
+1796027809539,6023,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-20,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6023,0,0
+1796027809627,6007,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-63,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6007,0,0
+1796027809726,6040,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-55,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6040,0,0
+1796027809506,6348,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,false,Offerta rifiutata (risposta false),172,360,5,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6348,0,0
+1796027809670,6195,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-6,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6195,0,0
+1796027809579,6307,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-27,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6306,0,0
+1796027809974,6028,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-43,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6028,0,0
+1796027810183,6007,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-62,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6007,0,0
+1796027810139,6076,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-41,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6076,0,0
+1796027810059,6172,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-56,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6172,0,0
+1796027810166,6123,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-12,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6123,0,0
+1796027810224,6157,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-21,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6157,0,0
+1796027810315,6278,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-54,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6278,0,0
+1796027810403,6301,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-60,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6301,0,0
+1796027810433,6349,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-32,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6349,0,0
+1796027810750,6096,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-7,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6096,0,0
+1796027810574,6285,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-4,text,false,Offerta rifiutata (risposta false),172,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6285,0,0
+1796027810757,6168,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-16,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6168,0,0
+1796027810778,6228,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-78,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6228,0,0
+1796027810970,6108,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-1,text,true,,171,391,80,85,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6108,0,0
+1796027810995,6149,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-64,text,true,,171,391,79,84,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6149,0,0
+1796027811031,6190,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-31,text,true,,171,391,78,83,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6190,0,0
+1796027811115,6169,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-11,text,true,,171,391,77,82,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6169,0,0
+1796027811375,5955,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-52,text,true,,171,391,76,81,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5955,0,0
+1796027811403,5968,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-68,text,true,,171,391,75,80,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5968,0,0
+1796027811418,5992,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-66,text,true,,171,391,74,79,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5992,0,0
+1796027811532,5918,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-42,text,true,,171,391,73,78,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5918,0,0
+1796027811457,6002,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-61,text,false,Offerta rifiutata (risposta false),172,391,72,77,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6002,0,0
+1796027811142,6325,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-33,text,false,Offerta rifiutata (risposta false),172,391,71,76,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,6325,0,0
+1796027811611,5890,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-49,text,true,,171,391,70,75,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5890,0,0
+1796027811669,5868,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-50,text,true,,171,391,69,74,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5867,0,0
+1796027811573,5973,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-71,text,false,Offerta rifiutata (risposta false),172,391,68,73,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5973,0,0
+1796027811640,5914,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-40,text,false,Offerta rifiutata (risposta false),172,391,67,72,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5914,0,0
+1796027811858,5728,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-28,text,true,,171,391,66,71,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5728,0,0
+1796027811684,5911,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-5,text,false,Offerta rifiutata (risposta false),172,391,65,70,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5911,0,0
+1796027811716,5885,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-35,text,false,Offerta rifiutata (risposta false),172,391,64,69,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5885,0,0
+1796027811897,5739,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-47,text,true,,171,391,63,68,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5739,0,0
+1796027812079,5592,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-25,text,true,,171,391,62,67,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5592,0,0
+1796027812227,5480,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-48,text,true,,171,391,61,66,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5480,0,0
+1796027812043,5672,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-22,text,false,Offerta rifiutata (risposta false),172,391,60,65,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5672,0,0
+1796027812306,5444,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-23,text,true,,171,391,59,64,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5444,0,0
+1796027812244,5514,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-30,text,false,Offerta rifiutata (risposta false),172,391,58,63,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5514,0,0
+1796027812426,5365,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-44,text,true,,171,391,57,62,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5365,0,0
+1796027812690,5135,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-65,text,true,,171,391,56,61,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5135,0,0
+1796027812730,5130,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-58,text,true,,171,391,55,60,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5130,0,0
+1796027812876,5019,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-13,text,true,,171,391,54,59,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5019,0,0
+1796027812591,5312,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-74,text,false,Offerta rifiutata (risposta false),172,391,53,58,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5312,0,0
+1796027812841,5068,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-70,text,false,Offerta rifiutata (risposta false),172,391,52,57,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5068,0,0
+1796027812779,5138,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-69,text,false,Offerta rifiutata (risposta false),172,391,51,56,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5137,0,0
+1796027813011,4941,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,55,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4941,0,0
+1796027813107,4889,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-39,text,true,,171,391,50,55,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4888,0,0
+1796027812994,5009,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-9,text,false,Offerta rifiutata (risposta false),172,391,49,54,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,5009,0,0
+1796027813236,4808,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-17,text,true,,171,391,48,53,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4808,0,0
+1796027813508,4574,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-34,text,true,,171,391,47,52,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4574,0,0
+1796027813557,4566,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-10,text,true,,171,391,46,51,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4566,0,0
+1796027813449,4683,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-45,text,false,Offerta rifiutata (risposta false),172,391,45,50,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4683,0,0
+1796027813523,4619,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-8,text,false,Offerta rifiutata (risposta false),172,391,44,49,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4619,0,0
+1796027813600,4582,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-77,text,true,,171,391,43,48,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4581,0,0
+1796027813489,4709,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-79,text,false,Offerta rifiutata (risposta false),172,391,42,47,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4709,0,0
+1796027813758,4473,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-76,text,true,,171,391,41,46,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4473,0,0
+1796027813869,4410,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-80,text,true,,171,391,40,45,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4410,0,0
+1796027813849,4441,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-14,text,false,Offerta rifiutata (risposta false),172,391,39,44,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4441,0,0
+1796027813965,4367,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-36,text,true,,171,391,38,43,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4366,0,0
+1796027814059,4306,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-57,text,true,,171,391,37,42,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4306,0,0
+1796027814015,4360,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-72,text,false,Offerta rifiutata (risposta false),172,391,36,41,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4360,0,0
+1796027814198,4215,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-19,text,true,,171,391,35,40,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4215,0,0
+1796027814093,4329,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-2,text,false,Offerta rifiutata (risposta false),172,391,34,39,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4329,0,0
+1796027814280,4175,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-37,text,true,,171,391,33,38,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4174,0,0
+1796027814310,4179,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-29,text,true,,171,391,32,37,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,4179,0,0
+1796027814614,3909,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-18,text,true,,171,391,31,36,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3909,0,0
+1796027814532,3998,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-3,text,false,Offerta rifiutata (risposta false),172,391,30,35,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3998,0,0
+1796027814640,3925,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,34,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3925,0,0
+1796027814710,3893,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-51,text,true,,171,391,29,34,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3893,0,0
+1796027814738,3903,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-59,text,true,,171,391,28,33,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3903,0,0
+1796027814843,3838,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-73,text,true,,171,391,27,32,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3838,0,0
+1796027814874,3855,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-53,text,true,,171,391,26,31,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3855,0,0
+1796027815005,3764,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-15,text,true,,171,391,25,30,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3764,0,0
+1796027815024,3782,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-67,text,true,,171,391,24,29,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3782,0,0
+1796027815240,3607,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-75,text,true,,171,391,23,28,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3607,0,0
+1796027815292,3593,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-24,text,true,,171,391,22,27,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3593,0,0
+1796027815205,3689,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,false,Offerta rifiutata (risposta false),172,360,5,26,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3689,0,0
+1796027815366,3565,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,26,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3565,0,0
+1796027815396,3583,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-38,text,true,,171,391,21,26,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3583,0,0
+1796027815434,3593,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-46,text,true,,171,391,20,25,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3593,0,0
+1796027815547,3528,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-26,text,true,,171,391,19,24,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3528,0,0
+1796027815565,3556,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-20,text,true,,171,391,18,23,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3556,0,0
+1796027815635,3533,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-63,text,true,,171,391,17,22,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3533,0,0
+1796027815854,3357,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,21,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3357,0,0
+1796027815887,3382,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-27,text,true,,171,391,16,21,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3382,0,0
+1796027815768,3514,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-55,text,false,Offerta rifiutata (risposta false),172,391,15,20,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3514,0,0
+1796027815867,3430,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-6,text,false,Offerta rifiutata (risposta false),172,391,14,19,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3430,0,0
+1796027816004,3340,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-43,text,true,,171,391,13,18,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3340,0,0
+1796027816217,3172,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-41,text,true,,171,391,12,17,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3172,0,0
+1796027816192,3208,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-62,text,false,Offerta rifiutata (risposta false),172,391,11,16,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3208,0,0
+1796027816291,3146,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-12,text,true,,171,391,10,15,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3146,0,0
+1796027816233,3212,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-56,text,false,Offerta rifiutata (risposta false),172,391,9,14,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3212,0,0
+1796027816384,3104,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-21,text,true,,171,391,8,13,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,3103,0,0
+1796027816595,2930,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-54,text,true,,171,391,7,12,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2930,0,0
+1796027816705,2871,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-60,text,true,,171,391,6,11,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2871,0,0
+1796027816783,2829,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-32,text,true,,171,391,5,10,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2829,0,0
+1796027816861,2788,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-4,text,true,,171,391,4,9,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2788,0,0
+1796027816848,2810,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-7,text,false,Offerta rifiutata (risposta false),172,391,3,8,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2810,0,0
+1796027816927,2765,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-16,text,true,,171,391,2,7,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2765,0,0
+1796027817007,2721,NewOffer,200,,Spike Burst (80 Utenti in 1s - al secondo 10) 2-78,text,true,,171,391,1,6,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,2721,0,0
+1796027817954,1806,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1806,0,0
+1796027818566,1234,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1234,0,0
+1796027818894,982,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,982,0,0
+1796027818932,998,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,998,0,0
+1796027819212,778,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,778,0,0
+1796027819760,625,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,625,0,0
+1796027819801,649,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,649,0,0
+1796027819877,629,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,629,0,0
+1796027819932,659,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,659,0,0
+1796027819991,672,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,672,0,0
+1796027820388,664,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,664,0,0
+1796027820451,660,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,660,0,0
+1796027820507,654,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,654,0,0
+1796027820592,629,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,629,0,0
+1796027820664,657,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,657,0,0
+1796027821052,643,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,643,0,0
+1796027821112,658,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,658,0,0
+1796027821162,670,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,670,0,0
+1796027821221,671,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,671,0,0
+1796027821322,697,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,696,0,0
+1796027821696,706,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,705,0,0
+1796027821771,760,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,759,0,0
+1796027821833,838,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,838,0,0
+1796027821893,859,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,859,0,0
+1796027822019,850,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,850,0,0
+1796027822402,902,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,902,0,0
+1796027822531,829,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,829,0,0
+1796027822673,771,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,771,0,0
+1796027822754,749,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,749,0,0
+1796027822871,731,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,731,0,0
+1796027823305,802,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,802,0,0
+1796027823362,813,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,813,0,0
+1796027823445,1048,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1048,0,0
+1796027823504,1157,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1157,0,0
+1796027823602,1166,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1166,0,0
+1796027824175,1354,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1354,0,0
+1796027824108,1438,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,false,Offerta rifiutata (risposta false),172,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1438,0,0
+1796027824494,1269,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1269,0,0
+1796027824662,1221,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1221,0,0
+1796027824770,1179,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1179,0,0
+1796027825529,783,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,783,0,0
+1796027825547,818,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,818,0,0
+1796027825764,696,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,696,0,0
+1796027825884,711,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,711,0,0
+1796027825949,705,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,704,0,0
+1796027826313,717,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,717,0,0
+1796027826366,737,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,737,0,0
+1796027826461,719,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,719,0,0
+1796027826595,705,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,705,0,0
+1796027826654,739,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,739,0,0
+1796027827030,732,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,732,0,0
+1796027827104,729,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,729,0,0
+1796027827181,716,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,716,0,0
+1796027827301,726,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,726,0,0
+1796027827393,726,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,726,0,0
+1796027827763,739,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,739,0,0
+1796027827833,753,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,753,0,0
+1796027827898,743,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,742,0,0
+1796027828027,747,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,747,0,0
+1796027828119,720,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,720,0,0
+1796027828503,779,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,779,0,0
+1796027828587,764,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,764,0,0
+1796027828641,798,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,798,0,0
+1796027828775,849,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,849,0,0
+1796027828840,861,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,861,0,0
+1796027829283,874,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,874,0,0
+1796027829352,874,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,874,0,0
+1796027829440,861,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,861,0,0
+1796027829625,850,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,850,0,0
+1796027829702,833,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,833,0,0
+1796027830158,831,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,831,0,0
+1796027830226,824,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,823,0,0
+1796027830302,858,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,858,0,0
+1796027830475,862,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,862,0,0
+1796027830536,864,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,864,0,0
+1796027830989,846,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,846,0,0
+1796027831050,848,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,848,0,0
+1796027831160,828,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,828,0,0
+1796027831338,827,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,827,0,0
+1796027831400,831,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,831,0,0
+1796027831836,1000,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1000,0,0
+1796027831899,1007,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1007,0,0
+1796027831989,1065,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1065,0,0
+1796027832166,1029,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1029,0,0
+1796027832231,1095,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1095,0,0
+1796027832836,943,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,943,0,0
+1796027832906,930,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,930,0,0
+1796027833054,892,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,891,0,0
+1796027833197,899,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,898,0,0
+1796027833328,954,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,953,0,0
+1796027833780,952,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,951,0,0
+1796027833837,951,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,951,0,0
+1796027833946,950,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,950,0,0
+1796027834098,922,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,922,0,0
+1796027834283,970,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,970,0,0
+1796027834732,976,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,976,0,0
+1796027834789,982,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,982,0,0
+1796027834896,1005,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,1005,0,0
+1796027835020,943,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,943,0,0
+1796027835253,899,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,899,0,0
+1796027835708,856,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,856,0,0
+1796027835772,870,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,869,0,0
+1796027835902,919,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,919,0,0
+1796027835963,945,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-5,text,true,,171,360,5,5,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,945,0,0
+1796027836152,963,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-1,text,true,,171,360,4,4,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,963,0,0
+1796027836565,899,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-3,text,true,,171,360,3,3,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,899,0,0
+1796027836642,860,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-2,text,true,,171,360,2,2,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,860,0,0
+1796027836821,782,NewOffer,200,,Baseline Load (5 Utenti - 45s) 1-4,text,true,,171,360,1,1,http://localhost:8080/MoneyArt-1.0-SNAPSHOT/newOffer,782,0,0

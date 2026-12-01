@@ -1,4 +1,4 @@
-﻿Date: 2026-11-24 17:10:17
-Benchmark: RivenditaServiceBenchmark
+﻿Date: 2026-11-30 11:51:05
+Benchmark: PartecipazioneAstaBenchmark
 JVM: java version "21.0.12.1" 2026-08-18 LTS
 CPU: AMD Ryzen 3 3250U with Radeon Graphics          (4 logical processors)
